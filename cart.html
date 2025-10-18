@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart - Flavor Compass</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body id="user-page" data-page="cart">
+    <header class="main-header">
+        <div class="header-content">
+            <h1><a href="menu.html">Flavor Compass</a></h1>
+            <nav id="user-nav" class="user-nav"></nav>
+            <a href="index.html" class="logout-btn">Exit</a>
+        </div>
+    </header>
+
+    <main class="user-container cart-container">
+        <h2>Your Cart</h2>
+        <div id="cart-items-container">
+            <p>Loading your cart...</p>
+        </div>
+        <div id="cart-summary" class="cart-summary">
+            <!-- Cart summary will be loaded here by JS -->
+        </div>
+    </main>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
